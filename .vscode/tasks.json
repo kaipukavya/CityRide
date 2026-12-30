@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run CityRide pipeline",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/v:on",
+				"/c",
+				"cd /d E:\\CityRide && E:\\CityRide\\.venv\\Scripts\\python.exe main.py & set \"RC=!ERRORLEVEL!\" & echo [PIPELINE_EXIT_CODE=!RC!] & exit /b !RC!"
+			],
+			"isBackground": false
+		}
+	]
+}

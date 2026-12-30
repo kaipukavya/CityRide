@@ -1,0 +1,6 @@
+quality_summary: {'total_input_records': 3475226, 'valid_records': 3230888, 'rejected_records': 244338, 'duplicate_records': 0}
+join_diagnostics: {'input_rows': 3230888, 'output_rows': 3230888, 'row_count_preserved': True, 'unmatched_pickup_zone_ids': 0, 'unmatched_dropoff_zone_ids': 0}
+aggregation_row_counts: {'pickup_demand': 258, 'hourly_demand': 24, 'daily_demand': 7, 'popular_routes': 31547, 'borough_analysis': 8, 'payment_analysis': 5}
+saved_output_counts: {'cleaned_trips': {'rows': 3230888, 'columns': 30}, 'pickup_demand': {'rows': 258, 'columns': 3}, 'hourly_demand': {'rows': 24, 'columns': 2}, 'daily_demand': {'rows': 7, 'columns': 2}, 'popular_routes': {'rows': 31547, 'columns': 5}, 'borough_analysis': {'rows': 8, 'columns': 5}, 'payment_analysis': {'rows': 5, 'columns': 2}, 'zone_ranking': {'rows': 258, 'columns': 4}}
+checks: {'input_equals_valid_plus_rejected': True, 'join_row_count_preserved': True, 'cleaned_rows_saved': True, 'aggregation_dataframes_created': True}
+all_checks_passed: True
