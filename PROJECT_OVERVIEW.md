@@ -177,5 +177,5 @@ The current unit tests cover:
 - Core aggregation totals
 - Zone enrichment and row-count preservation
 
-Tests use a session-scoped local Spark fixture. Because Spark startup and distributed work can be involved, test execution may take longer than a normal small Python test suite.
+
 
