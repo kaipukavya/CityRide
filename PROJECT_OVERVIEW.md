@@ -179,13 +179,3 @@ The current unit tests cover:
 
 Tests use a session-scoped local Spark fixture. Because Spark startup and distributed work can be involved, test execution may take longer than a normal small Python test suite.
 
-## Design characteristics and limits
-
-- The pipeline is modular and can be reused stage by stage.
-- Local Spark is configured conservatively for laptop use.
-- Full-dataset collection is avoided. RDD demonstration uses at most 20 records.
-- Spark DataFrame and SQL APIs are used for distributed processing.
-- Saved Parquet outputs are reloaded for basic persistence verification.
-- The pipeline does not convert the full dataset to Pandas.
-- Data-quality handling is rule-based and intentionally reports rejected records rather than discarding them silently.
-- The project is currently configured for the January 2025 yellow-taxi dataset and local execution.
