@@ -38,19 +38,12 @@ CityRide is a beginner-friendly, modular PySpark pipeline for analysing New York
 
 Run unit tests:
 
-```powershell
 pytest -q
-```
 
 Run the pipeline:
 
-```powershell
 python main.py
-```
 
-Set `CITYRIDE_SAMPLE_FRACTION` below `1.0` for development sampling, for example
-`$env:CITYRIDE_SAMPLE_FRACTION="0.1"`. It never changes raw input. Full processing
-is the default.
 
 ## Data-quality rules
 
@@ -64,11 +57,4 @@ Records are rejected for missing pickup/drop-off timestamps, drop-off before pic
 - `output/sample_data/` CSV and JSON samples
 - `output/reports/validation_report.txt`
 - `logs/cityride.log`
-
-## Limits
-
-The laptop run uses local Spark with four workers and 2 GB driver/executor settings,
-with adaptive query execution and eight shuffle partitions. Override these with
-`CITYRIDE_SPARK_MASTER`, `CITYRIDE_SPARK_DRIVER_MEMORY`, and
-`CITYRIDE_SPARK_EXECUTOR_MEMORY` when needed. Collect operations are limited to small samples. The pipeline does not convert the full dataset to Pandas.
 
